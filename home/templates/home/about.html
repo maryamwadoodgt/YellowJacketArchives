@@ -1,19 +1,20 @@
 {% extends 'base.html' %}
-{% block content %}
 {% load static %}
+{% load i18n %}
+{% block content %}
 <div class="p-3">
   <div class="container">
     <div class="row mt-3">
       <div class="col-md-6 mx-auto mb-3">
-        <h2>About</h2>
+        <h2 data-original="About">{% trans "About" %}</h2>
         <hr />
-        <p>Georgia Tech’s premier digital library designed exclusively for students. Dive into a rich collection
-           of academic texts, literary classics, research materials, and niche publications that span disciplines and interests.</p>
-        <p>Explore thousands of titles with ease, from foundational textbooks to rare scholarly works. Whether you're 
+        <p data-original="Georgia Tech’s premier digital library designed exclusively for students. Dive into a rich collection of academic texts, literary classics, research materials, and niche publications that span disciplines and interests.">{% blocktrans %}Georgia Tech’s premier digital library designed exclusively for students. Dive into a rich collection
+           of academic texts, literary classics, research materials, and niche publications that span disciplines and interests.{% endblocktrans %}</p>
+        <p data-original="Explore thousands of titles with ease, from foundational textbooks to rare scholarly works. Whether you're brushing up for exams or diving deep into a passion project, our platform makes it simple to browse, access, and read books instantly.">{% blocktrans %}Explore thousands of titles with ease, from foundational textbooks to rare scholarly works. Whether you're 
           brushing up for exams or diving deep into a passion project, our platform makes it simple to browse, access, and 
-          read books instantly.</p>
-        <p>Enjoy seamless access across your favorite devices — laptop, tablet, or smartphone — and let our smart search and 
-          personalized recommendations guide your next great read. At Yellow Jacket Archives, learning is always just a click away.</p>
+          read books instantly.{% endblocktrans %}</p>
+        <p data-original="Enjoy seamless access across your favorite devices — laptop, tablet, or smartphone — and let our smart search and personalized recommendations guide your next great read. At Yellow Jacket Archives, learning is always just a click away.">{% blocktrans %}Enjoy seamless access across your favorite devices — laptop, tablet, or smartphone — and let our smart search and 
+          personalized recommendations guide your next great read. At Yellow Jacket Archives, learning is always just a click away.{% endblocktrans %}</p>
       </div>
       <div class="col-md-6 mx-auto mb-3 text-center">
         <img src="{% static 'img/aboutimg.jpg' %}" class="max-width-100" alt="about" />
@@ -22,3 +23,44 @@
   </div>
 </div>
 {% endblock content %}
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  // Determine language prefix from URL (e.g., /es/about -> 'es')
+  const parts = window.location.pathname.split('/').filter(Boolean);
+  const candidate = parts.length ? parts[0] : '';
+  const supportedLangs = ['en','es','fr','de','zh-hans','ja','pt','hi'];
+  const lang = supportedLangs.includes(candidate) ? candidate : '';
+  if (!lang || lang === 'en') return; // nothing to do for English or missing prefix
+
+  const elems = document.querySelectorAll('[data-original]');
+  if (!elems.length) return;
+
+  async function translateText(text) {
+    try {
+      const res = await fetch(`/${lang}/translations/translate/`, {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({
+          text: text,
+          source_language: 'en',
+          target_language: lang
+        })
+      });
+      if (!res.ok) throw new Error('Network response was not ok');
+      const data = await res.json();
+      if (data && data.success && data.translated) return data.translated;
+    } catch (err) {
+      console.error('Translation error:', err);
+    }
+    return null;
+  }
+
+  elems.forEach(async (el) => {
+    const orig = el.dataset.original;
+    if (!orig) return;
+    const translated = await translateText(orig);
+    if (translated) el.innerText = translated;
+  });
+});
+</script>
