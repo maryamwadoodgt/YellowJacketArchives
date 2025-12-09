@@ -5,11 +5,12 @@ from django.http import JsonResponse
 from django.views.decorators.http import require_http_methods
 from django.views.decorators.csrf import csrf_exempt
 from django.contrib.auth.decorators import login_required
+from django.utils.translation import gettext as _
 from .models import UserLanguagePreference, CachedTranslation
 
 
 # LibreTranslate API endpoint (free, public API - no key required)
-LIBRETRANSLATE_API = "https://libretranslate.com/translate"
+LIBRETRANSLATE_API = _("https://libretranslate.com/translate")
 
 
 def translate_text(source_text, source_lang, target_lang):
@@ -31,9 +32,9 @@ def translate_text(source_text, source_lang, target_lang):
         response = requests.post(
             LIBRETRANSLATE_API,
             json={
-                "q": source_text,
-                "source": source_lang,
-                "target": target_lang,
+                "q": _(source_text),
+                "source": _(source_lang),
+                "target": _(target_lang),
             },
             timeout=10
         )

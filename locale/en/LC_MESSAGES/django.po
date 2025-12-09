@@ -1,0 +1,255 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-12-09 11:01-0500\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+#: cart/templates/cart/index.html:10 cart/views.py:22
+msgid "Borrow Cart"
+msgstr "Borrow Cart"
+
+#: cart/templates/cart/index.html:18
+msgid "ID"
+msgstr "ID"
+
+#: cart/templates/cart/index.html:19
+msgid "Name"
+msgstr "Name"
+
+#: cart/templates/cart/index.html:20 movies/templates/movies/show.html:22
+msgid "Quantity"
+msgstr "Quantity"
+
+#: cart/templates/cart/index.html:36
+msgid "Total items:"
+msgstr "Total items:"
+
+#: cart/templates/cart/index.html:38
+msgid "Borrow"
+msgstr "Borrow"
+
+#: cart/templates/cart/index.html:41
+msgid "Remove all books from Cart"
+msgstr "Remove all books from Cart"
+
+#: cart/templates/cart/purchase.html:7
+msgid "Borrow Request Completed"
+msgstr "Borrow Request Completed"
+
+#: cart/templates/cart/purchase.html:9
+msgid "Your borrow request has been recorded. Order number is:"
+msgstr ""
+
+#: home/templates/home/about.html:9 moviesstore/templates/base.html:32
+#: moviesstore/templates/base.html:84
+msgid "About"
+msgstr ""
+
+#: movies/templates/movies/edit_review.html:7
+#: movies/templates/movies/edit_review.html:29
+msgid "Edit Review"
+msgstr ""
+
+#: movies/templates/movies/edit_review.html:13
+msgid "5 stars"
+msgstr ""
+
+#: movies/templates/movies/edit_review.html:15
+msgid "4 stars"
+msgstr ""
+
+#: movies/templates/movies/edit_review.html:17
+msgid "3 stars"
+msgstr ""
+
+#: movies/templates/movies/edit_review.html:19
+msgid "2 stars"
+msgstr ""
+
+#: movies/templates/movies/edit_review.html:21
+msgid "1 star"
+msgstr ""
+
+#: movies/templates/movies/edit_review.html:24
+#: movies/templates/movies/show.html:90
+msgid "Comment:"
+msgstr ""
+
+#: movies/templates/movies/index.html:9
+msgid "Books"
+msgstr ""
+
+#: movies/templates/movies/index.html:16 movies/templates/movies/index.html:21
+msgid "Search"
+msgstr ""
+
+#: movies/templates/movies/index.html:36
+msgid "No cover"
+msgstr ""
+
+#: movies/templates/movies/show.html:11
+msgid "Summary:"
+msgstr ""
+
+#: movies/templates/movies/show.html:12
+msgid "Author:"
+msgstr ""
+
+#: movies/templates/movies/show.html:13
+msgid "Genre:"
+msgstr ""
+
+#: movies/templates/movies/show.html:14
+msgid "Publication Year:"
+msgstr ""
+
+#: movies/templates/movies/show.html:15
+msgid "Availability:"
+msgstr ""
+
+#: movies/templates/movies/show.html:15
+msgid "Available"
+msgstr ""
+
+#: movies/templates/movies/show.html:15
+msgid "Checked out"
+msgstr ""
+
+#: movies/templates/movies/show.html:27
+msgid "Add to cart"
+msgstr ""
+
+#: movies/templates/movies/show.html:33
+msgid "Reviews"
+msgstr ""
+
+#: movies/templates/movies/show.html:39
+msgid "Review by"
+msgstr ""
+
+#: movies/templates/movies/show.html:57
+msgid "Edit"
+msgstr ""
+
+#: movies/templates/movies/show.html:61
+msgid "Delete"
+msgstr ""
+
+#: movies/templates/movies/show.html:74
+msgid "Create a review"
+msgstr ""
+
+#: movies/templates/movies/show.html:96
+msgid "Add Review"
+msgstr ""
+
+#: movies/templates/movies/show.html:112
+msgid "No cover image"
+msgstr ""
+
+#: movies/templates/movies/show.html:120
+msgid "Find this book at nearby branches"
+msgstr ""
+
+#: movies/templates/movies/show.html:161
+msgid "Copies"
+msgstr ""
+
+#: movies/templates/movies/show.html:174
+msgid "Address not available"
+msgstr ""
+
+#: movies/templates/movies/show.html:175
+msgid "copies"
+msgstr ""
+
+#: movies/templates/movies/show.html:180
+msgid "View on Map"
+msgstr ""
+
+#: movies/templates/movies/show.html:190
+msgid "This book is not available at any nearby branches."
+msgstr ""
+
+#: movies/templates/movies/show.html:194
+msgid "Error loading branch information."
+msgstr ""
+
+#: movies/views.py:23
+msgid "Movies"
+msgstr ""
+
+#: moviesstore/templates/base.html:33
+msgid "Library"
+msgstr ""
+
+#: moviesstore/templates/base.html:34
+msgid "Cart"
+msgstr ""
+
+#: moviesstore/templates/base.html:40
+msgid "Language"
+msgstr ""
+
+#: moviesstore/templates/base.html:55
+msgid "My Holds"
+msgstr ""
+
+#: moviesstore/templates/base.html:56
+msgid "Logout"
+msgstr ""
+
+#: moviesstore/templates/base.html:58
+msgid "Login"
+msgstr ""
+
+#: moviesstore/templates/base.html:59
+msgid "Sign Up"
+msgstr ""
+
+#: moviesstore/templates/base.html:77
+msgid "YELLOW JACKET ARCHIVES"
+msgstr ""
+
+#: moviesstore/templates/base.html:79
+msgid ""
+"Welcome to Yellow Jacket Archives, your premier online destination for "
+"Georgia Tech's digital collections."
+msgstr ""
+
+#: moviesstore/templates/base.html:82
+msgid "LINKS"
+msgstr ""
+
+#: moviesstore/templates/base.html:87
+msgid "CONTACT"
+msgstr ""
+
+#: moviesstore/templates/base.html:89
+msgid "Atlanta, Georgia"
+msgstr ""
+
+#: moviesstore/templates/base.html:99
+msgid "DESIGNED BY Team 2"
+msgstr ""
+
+#: moviesstore/templates/base.html:102
+msgid "Copyright - 2025"
+msgstr ""
+
+#: translations/views.py:13
+msgid "https://libretranslate.com/translate"
+msgstr ""

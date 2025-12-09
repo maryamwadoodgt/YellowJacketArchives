@@ -5,13 +5,13 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: PACKAGE VERSION\n"
-"Report-Msgid-Bugs-To: \n"
+"Project-Id-Version: YellowJacketArchives 1.0\n"
+"Report-Msgid-Bugs-To: support@yellowjacketarchives.com\n"
 "POT-Creation-Date: 2025-11-12 20:53+0000\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
-"Language: \n"
+"PO-Revision-Date: 2025-11-13 10:00+0000\n"
+"Last-Translator: Translator Name <translator@example.com>\n"
+"Language-Team: German <de@li.org>\n"
+"Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -19,51 +19,51 @@ msgstr ""
 
 #: movies/templates/movies/index.html:9
 msgid "Books"
-msgstr ""
+msgstr "Bücher"
 
 #: movies/templates/movies/index.html:16 movies/templates/movies/index.html:21
 msgid "Search"
-msgstr ""
+msgstr "Suche"
 
 #: movies/templates/movies/index.html:36
 msgid "No cover"
-msgstr ""
+msgstr "Kein Umschlag"
 
 #: movies/templates/movies/show.html:11
 msgid "Summary:"
-msgstr ""
+msgstr "Zusammenfassung:"
 
 #: movies/templates/movies/show.html:12
 msgid "Author:"
-msgstr ""
+msgstr "Autor:"
 
 #: movies/templates/movies/show.html:13
 msgid "Genre:"
-msgstr ""
+msgstr "Genre:"
 
 #: movies/templates/movies/show.html:14
 msgid "Publication Year:"
-msgstr ""
+msgstr "Erscheinungsjahr:"
 
 #: movies/templates/movies/show.html:15
 msgid "Availability:"
-msgstr ""
+msgstr "Verfügbarkeit:"
 
 #: movies/templates/movies/show.html:15
 msgid "Available"
-msgstr ""
+msgstr "Verfügbar"
 
 #: movies/templates/movies/show.html:15
 msgid "Checked out"
-msgstr ""
+msgstr "Ausgeliehen"
 
 #: movies/templates/movies/show.html:22
 msgid "Quantity"
-msgstr ""
+msgstr "Menge"
 
 #: movies/templates/movies/show.html:27
 msgid "Add to cart"
-msgstr ""
+msgstr "In den Warenkorb"
 
 #: movies/templates/movies/show.html:33
 msgid "Reviews"
@@ -99,15 +99,15 @@ msgstr ""
 
 #: movies/templates/movies/show.html:120
 msgid "Find this book at nearby branches"
-msgstr ""
+msgstr "Finden Sie dieses Buch in nahegelegenen Filialen"
 
 #: movies/templates/movies/show.html:161
 msgid "Copies"
-msgstr ""
+msgstr "Kopien"
 
 #: movies/templates/movies/show.html:174
 msgid "Address not available"
-msgstr ""
+msgstr "Adresse nicht verfügbar"
 
 #: movies/templates/movies/show.html:175
 msgid "copies"
@@ -115,15 +115,15 @@ msgstr ""
 
 #: movies/templates/movies/show.html:180
 msgid "View on Map"
-msgstr ""
+msgstr "Auf der Karte anzeigen"
 
 #: movies/templates/movies/show.html:190
 msgid "This book is not available at any nearby branches."
-msgstr ""
+msgstr "Dieses Buch ist in keiner nahegelegenen Filiale verfügbar."
 
 #: movies/templates/movies/show.html:194
 msgid "Error loading branch information."
-msgstr ""
+msgstr "Fehler beim Laden der Filialinformationen."
 
 #: moviesstore/templates/base.html:32 moviesstore/templates/base.html:84
 msgid "About"
@@ -188,3 +188,35 @@ msgstr "ENTWORFEN VON Team 2"
 #: moviesstore/templates/base.html:102
 msgid "Copyright - 2025"
 msgstr "Urheberrecht - 2025"
+
+#: cart/templates/cart/index.html:9
+msgid "Borrow Cart"
+msgstr "Leihwagen"
+
+#: cart/templates/cart/index.html:18
+msgid "ID"
+msgstr "ID"
+
+#: cart/templates/cart/index.html:19
+msgid "Name"
+msgstr "Name"
+
+#: cart/templates/cart/index.html:20
+msgid "Quantity"
+msgstr "Menge"
+
+#: cart/templates/cart/index.html:36
+msgid "Total items:"
+msgstr "Gesamtanzahl:"
+
+#: cart/templates/cart/index.html:38
+msgid "Borrow"
+msgstr "Ausleihen"
+
+#: cart/templates/cart/index.html:41
+msgid "Remove all books from Cart"
+msgstr "Alle Bücher aus dem Wagen entfernen"
+
+#: cart/templates/cart/purchase.html:7
+msgid "Borrow Request Completed"
+msgstr "Ausleihanfrage abgeschlossen"

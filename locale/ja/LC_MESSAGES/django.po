@@ -21,7 +21,7 @@ msgstr ""
 msgid "Books"
 msgstr ""
 
-#: movies/templates/movies/index.html:16 movies/templates/movies/index.html:21
+#: movies/templates/movies/index.html:16
 msgid "Search"
 msgstr ""
 
@@ -188,3 +188,35 @@ msgstr "チーム2によって設計"
 #: moviesstore/templates/base.html:102
 msgid "Copyright - 2025"
 msgstr "著作権 - 2025"
+
+#: cart/templates/cart/index.html:10 cart/views.py:22
+msgid "Borrow Cart"
+msgstr "借用カート"
+
+#: cart/templates/cart/index.html:18
+msgid "ID"
+msgstr "ID"
+
+#: cart/templates/cart/index.html:19
+msgid "Name"
+msgstr "名前"
+
+#: cart/templates/cart/index.html:20
+msgid "Quantity"
+msgstr "数量"
+
+#: cart/templates/cart/index.html:36
+msgid "Total items:"
+msgstr "合計アイテム:"
+
+#: cart/templates/cart/index.html:38
+msgid "Borrow"
+msgstr "借りる"
+
+#: cart/templates/cart/index.html:41
+msgid "Remove all books from Cart"
+msgstr "カートからすべての本を削除"
+
+#: cart/templates/cart/purchase.html:7
+msgid "Borrow Request Completed"
+msgstr "借用リクエスト完了"

@@ -1,23 +1,21 @@
 # SOME DESCRIPTIVE TITLE.
-# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
-# This file is distributed under the same license as the PACKAGE package.
-# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# Copyright (C) 2023 YellowJacketArchives
+# This file is distributed under the same license as the YellowJacketArchives package.
+# Translator <translator@example.com>, 2023.
 #
-#, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: PACKAGE VERSION\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-11-12 20:53+0000\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
-"Language: \n"
+"Project-Id-Version: YellowJacketArchives 1.0\n"
+"Report-Msgid-Bugs-To: support@example.com\n"
+"POT-Creation-Date: 2023-10-01 12:00+0000\n"
+"PO-Revision-Date: 2023-10-01 12:00+0000\n"
+"Last-Translator: Translator <translator@example.com>\n"
+"Language-Team: Spanish <es@example.com>\n"
+"Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? "
-"1 : 2;\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #: movies/templates/movies/index.html:9
 msgid "Books"
@@ -113,7 +111,7 @@ msgstr "Dirección no disponible"
 
 #: movies/templates/movies/show.html:175
 msgid "copies"
-msgstr ""
+msgstr "copias"
 
 #: movies/templates/movies/show.html:180
 msgid "View on Map"
@@ -190,3 +188,35 @@ msgstr "DISEÑADO POR Equipo 2"
 #: moviesstore/templates/base.html:102
 msgid "Copyright - 2025"
 msgstr "Derechos de autor - 2025"
+
+#: cart/templates/cart/index.html:9
+msgid "Borrow Cart"
+msgstr "Carrito de Préstamos"
+
+#: cart/templates/cart/index.html:18
+msgid "ID"
+msgstr "ID"
+
+#: cart/templates/cart/index.html:19
+msgid "Name"
+msgstr "Nombre"
+
+#: cart/templates/cart/index.html:20
+msgid "Quantity"
+msgstr "Cantidad"
+
+#: cart/templates/cart/index.html:36
+msgid "Total items:"
+msgstr "Total de artículos:"
+
+#: cart/templates/cart/index.html:38
+msgid "Borrow"
+msgstr "Prestar"
+
+#: cart/templates/cart/index.html:41
+msgid "Remove all books from Cart"
+msgstr "Eliminar todos los libros del carrito"
+
+#: cart/templates/cart/purchase.html:7
+msgid "Borrow Request Completed"
+msgstr "Solicitud de Préstamo Completada"

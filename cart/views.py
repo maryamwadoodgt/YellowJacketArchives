@@ -6,6 +6,7 @@ from .models import Order, Item
 from django.db.models import Sum
 from decimal import Decimal
 from django.contrib.auth.decorators import login_required
+from django.utils.translation import gettext as _
 
 
 def index(request):
@@ -18,7 +19,7 @@ def index(request):
         cart_total = calculate_total_items(cart, movies_in_cart)
 
     template_data = {
-        'title': 'Borrow Cart',
+        'title': _('Borrow Cart'),
         'movies_in_cart': movies_in_cart,
         'cart_total': cart_total,
     }
@@ -57,6 +58,12 @@ def purchase(request):
         item.order = order
         item.quantity = cart[str(movie.id)]
         item.save()
+
+        # Decrement stock count for the movie
+        stock = movie.stocks.filter(branch__isnull=False).first()
+        if stock:
+            stock.count = max(stock.count - int(item.quantity), 0)
+            stock.save()
 
     request.session['cart'] = {}
     template_data = {}

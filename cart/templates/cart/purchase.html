@@ -1,12 +1,13 @@
 {% extends 'base.html' %}
+{% load i18n %}
 {% block content %}
 <div class="p-3">
   <div class="container">
     <div class="row mt-3">
       <div class="col mx-auto mb-3">
-  <h2>Borrow Request Completed</h2>
+  <h2>{% trans "Borrow Request Completed" %}</h2>
         <hr />
-  <p>Your borrow request has been recorded. Order number is: <b>#{{ template_data.order_id }}</b></p>
+  <p>{% trans "Your borrow request has been recorded. Order number is:" %} <b>#{{ template_data.order_id }}</b></p>
       </div>
     </div>
   </div>

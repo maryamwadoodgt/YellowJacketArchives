@@ -1,17 +1,17 @@
 # SOME DESCRIPTIVE TITLE.
-# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
-# This file is distributed under the same license as the PACKAGE package.
-# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# Copyright (C) 2023 YellowJacketArchives
+# This file is distributed under the same license as the YellowJacketArchives package.
+# Translator <translator@example.com>, 2023.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: PACKAGE VERSION\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-11-12 20:53+0000\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
-"Language: \n"
+"Project-Id-Version: YellowJacketArchives 1.0\n"
+"Report-Msgid-Bugs-To: support@example.com\n"
+"POT-Creation-Date: 2023-10-01 12:00+0000\n"
+"PO-Revision-Date: 2023-10-01 12:00+0000\n"
+"Last-Translator: Translator <translator@example.com>\n"
+"Language-Team: Portuguese <pt@example.com>\n"
+"Language: pt\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -21,7 +21,7 @@ msgstr ""
 msgid "Books"
 msgstr ""
 
-#: movies/templates/movies/index.html:16 movies/templates/movies/index.html:21
+#: movies/templates/movies/index.html:16
 msgid "Search"
 msgstr ""
 
@@ -39,31 +39,31 @@ msgstr ""
 
 #: movies/templates/movies/show.html:13
 msgid "Genre:"
-msgstr ""
+msgstr "Gênero"
 
 #: movies/templates/movies/show.html:14
 msgid "Publication Year:"
-msgstr ""
+msgstr "Ano de Publicação"
 
 #: movies/templates/movies/show.html:15
 msgid "Availability:"
-msgstr ""
+msgstr "Disponibilidade"
 
 #: movies/templates/movies/show.html:15
 msgid "Available"
-msgstr ""
+msgstr "Disponível"
 
 #: movies/templates/movies/show.html:15
 msgid "Checked out"
-msgstr ""
+msgstr "Emprestado"
 
 #: movies/templates/movies/show.html:22
 msgid "Quantity"
-msgstr ""
+msgstr "Quantidade"
 
 #: movies/templates/movies/show.html:27
 msgid "Add to cart"
-msgstr ""
+msgstr "Adicionar ao carrinho"
 
 #: movies/templates/movies/show.html:33
 msgid "Reviews"
@@ -188,3 +188,35 @@ msgstr "PROJETADO PELA Equipe 2"
 #: moviesstore/templates/base.html:102
 msgid "Copyright - 2025"
 msgstr "Direitos autorais - 2025"
+
+#: cart/templates/cart/index.html:9
+msgid "Borrow Cart"
+msgstr "Carrinho de Empréstimos"
+
+#: cart/templates/cart/index.html:18
+msgid "ID"
+msgstr "ID"
+
+#: cart/templates/cart/index.html:19
+msgid "Name"
+msgstr "Nome"
+
+#: cart/templates/cart/index.html:20
+msgid "Quantity"
+msgstr "Quantidade"
+
+#: cart/templates/cart/index.html:36
+msgid "Total items:"
+msgstr "Total de itens:"
+
+#: cart/templates/cart/index.html:38
+msgid "Borrow"
+msgstr "Emprestar"
+
+#: cart/templates/cart/index.html:41
+msgid "Remove all books from Cart"
+msgstr "Remover todos os livros do carrinho"
+
+#: cart/templates/cart/purchase.html:7
+msgid "Borrow Request Completed"
+msgstr "Solicitação de Empréstimo Concluída"

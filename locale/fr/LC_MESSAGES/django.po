@@ -15,7 +15,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #: movies/templates/movies/index.html:9
 msgid "Books"
@@ -188,3 +188,35 @@ msgstr "CONÇU PAR Équipe 2"
 #: moviesstore/templates/base.html:102
 msgid "Copyright - 2025"
 msgstr "Droits d'auteur - 2025"
+
+#: cart/templates/cart/index.html:9
+msgid "Borrow Cart"
+msgstr "Chariot d'emprunt"
+
+#: cart/templates/cart/index.html:18
+msgid "ID"
+msgstr "ID"
+
+#: cart/templates/cart/index.html:19
+msgid "Name"
+msgstr "Nom"
+
+#: cart/templates/cart/index.html:20
+msgid "Quantity"
+msgstr "Quantité"
+
+#: cart/templates/cart/index.html:36
+msgid "Total items:"
+msgstr "Articles totaux:"
+
+#: cart/templates/cart/index.html:38
+msgid "Borrow"
+msgstr "Emprunter"
+
+#: cart/templates/cart/index.html:41
+msgid "Remove all books from Cart"
+msgstr "Retirer tous les livres du chariot"
+
+#: cart/templates/cart/purchase.html:7
+msgid "Borrow Request Completed"
+msgstr "Demande d'emprunt terminée"

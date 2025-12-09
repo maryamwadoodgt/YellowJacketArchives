@@ -21,7 +21,7 @@ msgstr ""
 msgid "Books"
 msgstr ""
 
-#: movies/templates/movies/index.html:16 movies/templates/movies/index.html:21
+#: movies/templates/movies/index.html:16
 msgid "Search"
 msgstr ""
 
@@ -188,3 +188,35 @@ msgstr "टीम 2 द्वारा डिज़ाइन किया गय
 #: moviesstore/templates/base.html:102
 msgid "Copyright - 2025"
 msgstr "कॉपीराइट - 2025"
+
+#: cart/templates/cart/index.html:10 cart/views.py:22
+msgid "Borrow Cart"
+msgstr "उधार गाड़ी"
+
+#: cart/templates/cart/index.html:18
+msgid "ID"
+msgstr "आईडी"
+
+#: cart/templates/cart/index.html:19
+msgid "Name"
+msgstr "नाम"
+
+#: cart/templates/cart/index.html:20
+msgid "Quantity"
+msgstr "मात्रा"
+
+#: cart/templates/cart/index.html:36
+msgid "Total items:"
+msgstr "कुल वस्तुएं:"
+
+#: cart/templates/cart/index.html:38
+msgid "Borrow"
+msgstr "उधार लें"
+
+#: cart/templates/cart/index.html:41
+msgid "Remove all books from Cart"
+msgstr "गाड़ी से सभी किताबें हटाएं"
+
+#: cart/templates/cart/purchase.html:7
+msgid "Borrow Request Completed"
+msgstr "उधार अनुरोध पूरा हुआ"

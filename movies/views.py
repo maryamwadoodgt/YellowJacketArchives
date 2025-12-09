@@ -5,6 +5,7 @@ from django.db.models import Q
 from django.http import JsonResponse
 from .models import LibraryBranch, Stock
 from django.utils import translation
+from django.utils.translation import gettext as _
 
 # Revised code with enhanced search functionality
 def index(request):
@@ -19,10 +20,11 @@ def index(request):
         movies = Movie.objects.all()
 
     template_data = {
-        'title': 'Movies',
+        'title': _('Movies'),
         'movies': movies
     }
     return render(request, 'movies/index.html', {'template_data': template_data})
+
 
 def show(request, id):
     movie = Movie.objects.get(id=id)
@@ -96,8 +98,8 @@ def branches_list(request):
     for b in branches:
         data.append({
             'id': b.id,
-            'name': b.name,
-            'address': b.address,
+            'name': _(b.name),
+            'address': _(b.address),
             'latitude': float(b.latitude) if b.latitude is not None else None,
             'longitude': float(b.longitude) if b.longitude is not None else None,
             'phone': b.phone,
@@ -114,8 +116,8 @@ def movie_branches(request, id):
         b = s.branch
         data.append({
             'branch_id': b.id,
-            'branch_name': b.name,
-            'address': b.address,
+            'branch_name': _(b.name),
+            'address': _(b.address),
             'latitude': float(b.latitude) if b.latitude is not None else None,
             'longitude': float(b.longitude) if b.longitude is not None else None,
             'phone': b.phone,

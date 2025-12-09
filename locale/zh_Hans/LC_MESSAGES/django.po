@@ -187,3 +187,35 @@ msgstr "由第2队设计"
 #: moviesstore/templates/base.html:102
 msgid "Copyright - 2025"
 msgstr "版权 - 2025"
+
+#: cart/templates/cart/index.html:9
+msgid "Borrow Cart"
+msgstr "借书车"
+
+#: cart/templates/cart/index.html:18
+msgid "ID"
+msgstr "编号"
+
+#: cart/templates/cart/index.html:19
+msgid "Name"
+msgstr "名称"
+
+#: cart/templates/cart/index.html:20
+msgid "Quantity"
+msgstr "数量"
+
+#: cart/templates/cart/index.html:36
+msgid "Total items:"
+msgstr "总项目:"
+
+#: cart/templates/cart/index.html:38
+msgid "Borrow"
+msgstr "借"
+
+#: cart/templates/cart/index.html:41
+msgid "Remove all books from Cart"
+msgstr "从车中移除所有书籍"
+
+#: cart/templates/cart/purchase.html:7
+msgid "Borrow Request Completed"
+msgstr "借书请求已完成"
